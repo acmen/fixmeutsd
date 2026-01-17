@@ -1,0 +1,1 @@
+import{j as t}from"./index.js";import s from"./WalletItem.js";import"./useBreakpoint.js";function i(){return t.jsxs("div",{style:{display:"grid",gridTemplateColumns:"repeat(auto-fill, 300px)",gap:16,justifyContent:"center"},children:[t.jsx(s,{}),t.jsx(s,{}),t.jsx(s,{}),t.jsx(s,{}),t.jsx(s,{}),t.jsx(s,{}),t.jsx(s,{}),t.jsx(s,{})]})}export{i as default};

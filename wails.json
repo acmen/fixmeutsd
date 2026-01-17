@@ -1,0 +1,14 @@
+{
+  "name": "fixmeusdt",
+  "outputfilename": "fixmeusdt",
+  "assetdir": "frontend/dist",
+  "wailsjsdir": "frontend/src",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "http://localhost:5173",
+  "author": {
+    "name": "李杰",
+    "email": "lijie1217@lexue.com"
+  }
+}
